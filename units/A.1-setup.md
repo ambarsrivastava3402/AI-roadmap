@@ -1,6 +1,6 @@
 # A.1 Setup
 
-Status: in progress (started 2026-12-14)
+Status: done (2026-12-14)
 
 ## Starting point
 
@@ -22,4 +22,11 @@ Status: in progress (started 2026-12-14)
 
 ## Result
 
-(to fill in)
+- `projects/prerequisites/hello.py` prints `Hello, AI engineers!` when run with `python3 hello.py`.
+- `python3 --version` gives 3.12.16, resolved from `/opt/homebrew/opt/python@3.12/libexec/bin/python3`.
+
+## Summary
+
+- Homebrew installs Python as `python3.12` and does not take over the plain `python3` name, so the system 3.9.6 kept running until its `libexec/bin` folder was put first on `PATH` in `~/.zshrc`.
+- `which python3` and `python3 --version` are the two checks for "which Python am I actually running".
+- A mistyped command (`pyhton3`) gives `zsh: command not found`: that message is about the command name, not the script.

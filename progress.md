@@ -8,7 +8,7 @@ Order: Prerequisites, then Modules 1-6 (Days 1-100), then Add-on A (Level 9), Ad
 
 ### Part A: Python Basics (Week 1)
 
-- [ ] **A.1** Setup | status: in progress | completed: -
+- [x] **A.1** Setup | status: done | completed: 2026-12-14
 - [ ] **A.2** Variables, types and input | status: not started | completed: -
 - [ ] **A.3** Conditionals and loops | status: not started | completed: -
 - [ ] **A.4** Lists, dictionaries and tuples | status: not started | completed: -
