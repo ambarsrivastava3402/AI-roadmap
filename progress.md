@@ -8,7 +8,7 @@ Order: Prerequisites, then Modules 1-6 (Days 1-100), then Add-on A (Level 9), Ad
 
 ### Part A: Python Basics (Week 1)
 
-- [ ] **A.1** Setup | status: not started | completed: -
+- [ ] **A.1** Setup | status: in progress | completed: -
 - [ ] **A.2** Variables, types and input | status: not started | completed: -
 - [ ] **A.3** Conditionals and loops | status: not started | completed: -
 - [ ] **A.4** Lists, dictionaries and tuples | status: not started | completed: -
@@ -178,7 +178,7 @@ All five must be true before Unit 1.1.
 2. **Add-on B, Level 10 (LLMOps)** second. It is hands-on work on the RAG app and agent already in `projects/`, and it produces the config-driven, containerised, eval-gated app that Level 11 needs.
 3. **Add-on C, Level 11 (Managed AI Platforms)** last. Its capstone redeploys an earlier app and re-runs the eval suite, so it is easier once Level 10 exists. It is also the most role-dependent: essential for enterprise and IT services roles, lighter for startups.
 
-Levels 10 and 11 could swap if the target role is enterprise-heavy and time is short; revisit once the target role is set.
+There is no specific target role (decided 2026-12-14: the aim is general skill-building), so this order stands and all three add-ons are done in full.
 
 The add-ons refer to levels of the full roadmap by number. My reading of how they map onto this track: Level 4 = Module 4 (RAG), Level 5 = Module 5 (Agents), Level 7 = the evaluation parts (Module 4 Part 3, Module 5 Part 3), Level 8 = the security parts (Module 4 Part 4, Module 5 Part 4).
 

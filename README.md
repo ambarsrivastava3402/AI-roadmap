@@ -4,7 +4,7 @@
 
 Become a backend engineer with strong AI engineering skills. Starting point: 5 years of software experience, Python not yet strong.
 
-Target role or company type: to be decided.
+No specific target role or company type: the aim is to skill up across the whole plan.
 
 ## Plan order
 
