@@ -11,7 +11,7 @@ Order: Prerequisites, then Modules 1-6 (Days 1-100), then Add-on A (Level 9), Ad
 - [x] **A.1** Setup | status: done | completed: 2026-12-14
 - [x] **A.2** Variables, types and input | status: done | completed: 2026-12-15
 - [x] **A.3** Conditionals and loops | status: done | completed: 2026-12-15
-- [ ] **A.4** Lists, dictionaries and tuples | status: not started | completed: -
+- [x] **A.4** Lists, dictionaries and tuples | status: done | completed: 2026-12-15
 - [ ] **A.5** Functions | status: not started | completed: -
 - [ ] **A.6** Files and error handling | status: not started | completed: -
 - [ ] **A.7** Modules and packages | status: not started | completed: -
